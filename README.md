@@ -1,6 +1,6 @@
 # Micro Shift — готовые сборки
 
-Здесь публикуются только скомпилированные тестовые сборки мода **Micro Shift** для Satisfactory (Windows / Steam). Исходного кода в этом репозитории нет.
+Здесь публикуются только скомпилированные тестовые сборки мода **Micro Shift** для Satisfactory (Windows: Steam и Epic Games Store). Исходного кода в этом репозитории нет.
 
 ## Скачать
 
@@ -12,7 +12,9 @@
 
 Предыдущая тестовая версия — [0.9.0 (v0.9)](https://github.com/BanShieRU/MicroShift-Releases/releases/tag/v0.9).
 
-Внутри архива — папка `MicroShift`, готовая к копированию в `...\FactoryGame\Mods\`. Подробная инструкция по установке и проверке файлов — в `README-INSTALL.txt` внутри архива.
+Внутри архива — папка `MicroShift`, готовая к копированию в `...\FactoryGame\Mods\`. В `Binaries\Win64` лежат бинарники для обеих платформ: `FactoryGameSteam-*` для Steam и `FactoryGameEGS-*` для Epic Games Store; нужную пару SML выбирает сам. Подробная инструкция по установке и проверке файлов — в `README-INSTALL.txt` внутри архива.
+
+**Платформы:** Steam-сборка проверена в игре. EGS-бинарник собран под ту же версию игры (`clean-core-271`), но в игре из Epic Games Store ещё не проверялся — если запустишь на Epic, сообщи, пожалуйста, о результате и приложи лог игры.
 
 ## Что это
 
@@ -22,7 +24,7 @@ Micro Shift превращает уже построенный завод в р�
 
 ## Требования
 
-- Satisfactory 1.2.6 CL#588266 (Steam, Windows)
+- Satisfactory 1.2.6 CL#588266 (Windows: Steam или Epic Games Store)
 - Satisfactory Mod Loader (SML) 3.12.1 — например, через Satisfactory Mod Manager
 - Windows x64 + Visual C++ Redistributable 2015–2022 x64
 
